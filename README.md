@@ -21,3 +21,11 @@ The Android link carries the non-personal campaign labels `stopthisplanet.com`,
 `website`, and `android_launch` in the encoded Play referrer. These labels may be
 reported in Play Console subject to attribution and reporting thresholds. No
 visitor-level analytics or purchase attribution SDK is installed by this link.
+
+Multilingual search pages: `manifesto-data.json` remains the sole text source.
+Run `python tools/build_manifesto_locales.py` after changing approved source text;
+`--check` verifies generated files. Twelve non-English translations are complete
+static HTML at `/manifesto/{language}/`, with self canonicals, reciprocal hreflang
+and normal language links. English remains at `/manifesto.html`; legacy `?lang=`
+links redirect to the corresponding static page. No manifesto text is rewritten.
+This enables crawling; it does not prove indexing, traffic or ranking.

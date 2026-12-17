@@ -1,2 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://stopthisplanet.com/</loc></url><url><loc>https://stopthisplanet.com/manifesto.html</loc></url><url><loc>https://stopthisplanet.com/privacy.html</loc></url><url><loc>https://stopthisplanet.com/account-deletion.html</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://stopthisplanet.com/</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto.html</loc></url>
+<url><loc>https://stopthisplanet.com/privacy.html</loc></url>
+<url><loc>https://stopthisplanet.com/account-deletion.html</loc></url>
+<url><loc>https://stopthisplanet.com/terms.html</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto/ru/</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto/es/</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto/pt/</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto/fr/</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto/de/</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto/zh/</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto/ar/</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto/hi/</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto/id/</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto/ja/</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto/ko/</loc></url>
+<url><loc>https://stopthisplanet.com/manifesto/tr/</loc></url>
+</urlset>

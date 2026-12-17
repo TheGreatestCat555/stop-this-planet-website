@@ -21,8 +21,10 @@
       document.documentElement.lang=code;select.value=code;
       const url=new URL(location.href);url.searchParams.set('lang',code);history.replaceState(null,'',url);
     }
-    const code=new URLSearchParams(location.search).get('lang');render(languages[code]?code:'en');
-    select.addEventListener('change',()=>render(select.value));
+    const code=new URLSearchParams(location.search).get('lang');
+    if(code&&code!=='en'&&languages[code]){location.replace('/manifesto/'+code+'/');return;}
+    render('en');
+    select.addEventListener('change',()=>{location.assign(select.value==='en'?'/manifesto.html':'/manifesto/'+select.value+'/');});
   }catch{
     select.disabled=true;
     const message=document.createElement('p');message.setAttribute('role','status');message.textContent='Language selection is temporarily unavailable. The complete English text remains below.';select.after(message);
