@@ -29,3 +29,8 @@ static HTML at `/manifesto/{language}/`, with self canonicals, reciprocal hrefla
 and normal language links. English remains at `/manifesto.html`; legacy `?lang=`
 links redirect to the corresponding static page. No manifesto text is rewritten.
 This enables crawling; it does not prove indexing, traffic or ranking.
+
+Each reader has a separate Android link after the text. Its Play referrer uses
+the same source and medium as the home page with campaign manifesto_read.
+The generator owns these notes. They do not modify the manifesto or require
+JavaScript. The app is optional and the complete text remains free.
